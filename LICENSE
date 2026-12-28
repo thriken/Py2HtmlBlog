@@ -1,21 +1,47 @@
-MIT License
+Py2HtmlBlog 署名链许可协议（MIT + Attribution Chain）
+SPDX-License-Identifier: LicenseRef-Py2HtmlBlog-Attribution-Chain
 
-Copyright (c) 2026 thriken
+Copyright (c) 2026 thriken <49754208@qq.com> (https://github.com/thriken)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本许可适用于 Py2HtmlBlog 项目中由上述版权人及后续贡献者编写的程序、脚本、
+模板、配置与文档；用户使用本软件创作的文章、数据及生成的站点内容不在此限。
+随项目附带的第三方组件按各自上游版权与许可声明执行，不适用本协议第二条的
+署名链追加义务（详见第四条）。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+一、授权
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+特此免费授予任何获得本软件副本的人以无限制地处理本软件的权利，包括但不限于
+使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，但须遵守下列条件。
+
+二、署名链（核心条件）
+
+1. 保留：本软件的全部副本或实质部分中，必须完整保留上述版权声明、本许可全文，
+   以及 AUTHORS 文件中已有的全部作者署名条目；不得删除、合并或篡改既有条目。
+2. 追加：任何人修改本软件并对外分发（包括发布 fork、分发源码或模板包、打包镜像、
+   再发行、提供修改后的 GUI/Web 界面等）时，必须在 AUTHORS 署名链末尾追加本人的
+   署名条目（姓名或昵称，可附联系方式或主页链接），保持前序条目及其顺序不变。
+   基于他人版本继续修改并分发的，须保留完整的前序署名链并再加本人署名，以此类推，
+   使下游版本始终携带完整的作者链。仅内部使用、未对外分发本软件时不触发追加义务；
+   使用本软件生成并发布自己的博客站点，不视为对外分发本软件。
+3. 源文件头部：各源文件头部的版权声明与 AUTHORS 共同构成署名链。允许在源文件头部
+   追加新的作者行，但不得删除或改动已有行。
+4. 界面展示：若修改后的软件提供图形界面或 Web 管理界面，须在关于/页脚等位置保留
+   作者署名信息（或指向 AUTHORS 的链接）。
+5. 不得利用前序作者姓名或链接为衍生版本背书，亦不得暗示前序作者认可或承担衍生版本
+   的责任。
+
+三、免责
+
+本软件按“原样”提供，不附带任何明示或暗示的保证，包括但不限于适销性、
+特定用途适用性与不侵权保证。在任何情况下，版权人或署名链中的任何作者均不对因
+使用或无法使用本软件而产生的任何索赔、损害或其他责任负责，无论其基于合同、
+侵权或其他法律理由。
+
+四、第三方组件
+
+- templates/enterprise/ 与 templates/enterprise_light/ 中的 css/all.min.css 及
+  fonts/（Font Awesome Free 6.4.0，Copyright 2023 Fonticons, Inc.）：图标
+  CC BY 4.0、字体 SIL OFL 1.1、代码 MIT，详见 https://fontawesome.com/license/free 。
+- templates/inove/（iNove 1.2.3，mg12，http://www.neoease.com/）及
+  templates/*.zip（ThingamaBlog 原装模板转换）保留各自上游版权与许可声明。
+- requirements.txt 中的第三方 Python 依赖由用户自行安装，各自适用其上游许可。
