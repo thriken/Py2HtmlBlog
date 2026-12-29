@@ -1,4 +1,5 @@
 [简体中空](readme.cn.md) | [English](readme.md)
+[![Py2HtmlBlog](https://raw.githubusercontent.com/thriken/Py2HtmlBlog/page/cards/Py2HtmlBlog.svg)](https://github.com/thriken/Py2HtmlBlog)
 # py2htmlblog — 静态博客生成器
 
 > 模仿 ThingamaBlog 原理，使用 Python 编写的静态博客生成器。
