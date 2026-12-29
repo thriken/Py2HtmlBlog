@@ -1,0 +1,31 @@
+name: 更新仓库卡片
+on:
+  schedule:
+    - cron: "0 16 * * *"        # UTC 16:00，即北京时间次日 0:00
+  workflow_dispatch:
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write           # 允许把生成的 SVG 提交回仓库
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: page                 # 工作流仍在 main 定时触发，但只在 page 分支生成/提交卡片
+
+      - name: 生成当前仓库的卡片
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: "username=${{ github.repository_owner }}&repo=${{ github.event.repository.name }}"
+          path: cards/${{ github.event.repository.name }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 提交回仓库
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cards/*.svg
+          git commit -m "更新仓库卡片" || exit 0
+          git push origin HEAD:page
